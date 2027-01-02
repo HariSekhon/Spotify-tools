@@ -79,6 +79,8 @@
 [![Alpine](https://github.com/HariSekhon/Spotify-tools/workflows/Alpine/badge.svg)](https://github.com/HariSekhon/Spotify-tools/actions?query=workflow%3A%22Alpine%22)
 [![Alpine 3](https://github.com/HariSekhon/Spotify-tools/workflows/Alpine%203/badge.svg)](https://github.com/HariSekhon/Spotify-tools/actions?query=workflow%3A%22Alpine+3%22)
 
+[![DeepWiki](https://img.shields.io/badge/DeepWiki-Documentation-0052CC?logo=googledocs&logoColor=white)](https://deepwiki.com/HariSekhon/Spotify-tools)
+
 [git.io/spotify](https://git.io/spotify)
 
 Spotify tools to make it easy to:
